@@ -1,0 +1,5 @@
+# Tested on Windows with Python 3.12.
+mediapipe==1.5.0
+numpy==2.5.5
+opencv-contrib-python==5.1.0.95
+pyvirtualcam==0.15.0
